@@ -18,6 +18,6 @@
     "athletes",
     "women's soccer"
   ],
-  "icon": "icon.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.rosterahq.com/privacy-terms"
 }
