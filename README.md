@@ -9,17 +9,16 @@ leagues.
 ## Requirements
 
 A verified Rostera club or scout account, or Rostera administrator access.
-Athlete and agent accounts cannot use the recruiting tools. Rostera only
+Athlete and representative accounts cannot use the recruiting tools. Rostera only
 returns information your account is authorized to see.
 
 ## What this plugin contains
 
-- **`.mcp.json`**: one remote MCP server, `rostera-recruiting`, at
-  `https://mcp-claude.rosterahq.com/mcp` (streamable HTTP). There is no local
-  code, no install step and no bundled binaries.
-- **`skills/rostera-recruiting`**: guidance that helps Claude choose the right
-  Rostera tool, use valid filter values, paginate correctly and present
-  profile-reported evidence honestly. It runs no commands.
+- **Remote connection:** one remote Rostera recruiting server (streamable
+  HTTP). The plugin has no local code and no bundled binaries.
+- **Skill guidance:** helps Claude choose the right Rostera tool, use valid
+  filter values, paginate correctly and present profile-reported evidence
+  honestly. It does not run anything on your computer.
 
 ## Tools
 
@@ -40,7 +39,7 @@ messages or makes payments.
 
 You sign in with your Rostera account through OAuth 2.0 (authorization code
 with PKCE). Claude never sees your password. Requests go only to the Rostera
-MCP server named above, which reads from Rostera's own database. The plugin
+server, which reads from Rostera's own database. The plugin
 does not send data anywhere else.
 
 Rostera excludes athlete email addresses, phone numbers and direct media links
@@ -48,14 +47,11 @@ from tool results. Each request is logged for security and auditing. Athlete
 information is profile-reported. Passport records do not establish work
 eligibility.
 
-## Setup
+## Getting started
 
-1. Add the Rostera plugin from the Claude plugin directory, or add the MCP
-   server URL above as a custom connector.
-2. When prompted, sign in with your Rostera club, scout or administrator
-   account and approve access.
-3. Ask Claude a recruiting question. To disconnect, remove the connector in
-   Claude settings.
+Connect Rostera from the Claude plugin directory, sign in with your Rostera
+club, scout or administrator account, and approve access. Then ask Claude a
+recruiting question. You can disconnect at any time from your Claude account.
 
 ## What Rostera does not do
 
@@ -69,8 +65,8 @@ eligibility.
 ## Troubleshooting
 
 - **Access denied or no recruiting access:** Your account must be a verified
-  club, verified scout or administrator account. Athlete and agent accounts
-  are not supported.
+  club, verified scout or administrator account. Athlete and representative
+  accounts are not supported.
 - **Sign-in loop or expired session:** Disconnect and reconnect the connector,
   then sign in again.
 - **Missing or outdated athlete details:** Information is profile-reported

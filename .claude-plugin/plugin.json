@@ -22,7 +22,7 @@
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.rosterahq.com/privacy-terms",
   "repository": "https://github.com/malwalden5/rostera-claude-plugin",
-  "supportUrl": "mailto:support@rosterahq.com",
+  "supportUrl": "support@rosterahq.com",
   "documentationUrl": "https://github.com/malwalden5/rostera-claude-plugin#readme",
   "termsOfServiceUrl": "https://www.rosterahq.com/privacy-terms"
 }
