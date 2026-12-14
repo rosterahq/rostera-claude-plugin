@@ -15,6 +15,9 @@
     "soccer",
     "women's football",
     "scouting",
-    "athletes"
-  ]
+    "athletes",
+    "women's soccer"
+  ],
+  "icon": "icon.png",
+  "privacyPolicyUrl": "https://www.rosterahq.com/privacy-terms"
 }
