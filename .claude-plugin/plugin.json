@@ -1,6 +1,7 @@
 {
   "name": "rostera",
   "version": "1.0.0",
+  "displayName": "Rostera Recruiting",
   "description": "Discover women's football talent with authorized Rostera recruiting tools: search athletes, explore market availability, compare profiles and get dated league context.",
   "author": {
     "name": "Rostera, Inc.",
