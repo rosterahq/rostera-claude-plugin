@@ -26,15 +26,15 @@ returns information your account is authorized to see.
 All seven tools only retrieve recruiting data. None edits profiles, sends
 messages or makes payments.
 
-| Tool | Purpose |
-| --- | --- |
-| `get_recruiting_account` | Check the connected account's role and recruiting access |
-| `get_filter_options` | Valid positions, countries, languages, leagues and statuses |
-| `search_athletes` | Find individual players with filters and pagination |
-| `market_summary` | Aggregate counts and availability overview |
-| `get_athlete_dossier` | One athlete's full authorized profile |
-| `get_athlete_dossiers` | Compare up to five athlete profiles in one request |
-| `get_league_context` | Curated, dated league background |
+| Tool | Title | Purpose |
+| --- | --- | --- |
+| `get_recruiting_account` | View Recruiting Account | Check the connected account's role and recruiting access |
+| `get_filter_options` | Get Filter Options | Valid positions, countries, languages, leagues and statuses |
+| `search_athletes` | Search Athletes | Find individual players with filters and pagination |
+| `market_summary` | Market Summary | Aggregate counts and availability overview |
+| `get_athlete_dossier` | View Athlete Profile | One athlete's full authorized profile |
+| `get_athlete_dossiers` | Compare Athlete Profiles | Compare up to five athlete profiles in one request |
+| `get_league_context` | Get League Context | Curated, dated league background |
 
 ## Authentication and data handling
 
@@ -47,6 +47,34 @@ Rostera excludes athlete email addresses, phone numbers and direct media links
 from tool results. Each request is logged for security and auditing. Athlete
 information is profile-reported. Passport records do not establish work
 eligibility.
+
+## Setup
+
+1. Add the Rostera plugin from the Claude plugin directory, or add the MCP
+   server URL above as a custom connector.
+2. When prompted, sign in with your Rostera club, scout or administrator
+   account and approve access.
+3. Ask Claude a recruiting question. To disconnect, remove the connector in
+   Claude settings.
+
+## What Rostera does not do
+
+- It does not edit athlete profiles, send messages, contact athletes or make
+  payments.
+- It does not return athlete email addresses, phone numbers or direct media
+  links.
+- It does not show data your Rostera account is not authorized to see.
+- It does not provide work-eligibility, visa or transfer-rule determinations.
+
+## Troubleshooting
+
+- **Access denied or no recruiting access:** Your account must be a verified
+  club, verified scout or administrator account. Athlete and agent accounts
+  are not supported.
+- **Sign-in loop or expired session:** Disconnect and reconnect the connector,
+  then sign in again.
+- **Missing or outdated athlete details:** Information is profile-reported
+  and may be incomplete. Check the athlete's Rostera profile link.
 
 ## Example prompts
 
