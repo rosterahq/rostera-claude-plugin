@@ -14,11 +14,11 @@ returns information your account is authorized to see.
 
 ## What this plugin contains
 
-- **Remote connection:** one remote Rostera recruiting server (streamable
-  HTTP). The plugin has no local code and no bundled binaries.
+- **Remote connection:** a connection to Rostera's hosted recruiting service.
+  The plugin contains no local code.
 - **Skill guidance:** helps Claude choose the right Rostera tool, use valid
   filter values, paginate correctly and present profile-reported evidence
-  honestly. It does not run anything on your computer.
+  honestly.
 
 ## Tools
 
@@ -47,12 +47,6 @@ from tool results. Each request is logged for security and auditing. Athlete
 information is profile-reported. Passport records do not establish work
 eligibility.
 
-## Getting started
-
-Connect Rostera from the Claude plugin directory, sign in with your Rostera
-club, scout or administrator account, and approve access. Then ask Claude a
-recruiting question. You can disconnect at any time from your Claude account.
-
 ## What Rostera does not do
 
 - It does not edit athlete profiles, send messages, contact athletes or make
@@ -67,8 +61,8 @@ recruiting question. You can disconnect at any time from your Claude account.
 - **Access denied or no recruiting access:** Your account must be a verified
   club, verified scout or administrator account. Athlete and representative
   accounts are not supported.
-- **Sign-in loop or expired session:** Disconnect and reconnect the connector,
-  then sign in again.
+- **Sign-in problems or expired session:** Sign out of Rostera in your
+  browser and sign in again.
 - **Missing or outdated athlete details:** Information is profile-reported
   and may be incomplete. Check the athlete's Rostera profile link.
 
@@ -81,5 +75,5 @@ recruiting question. You can disconnect at any time from your Claude account.
 
 ## Support
 
-- Email: support@rosterahq.com
-- Privacy and terms: https://www.rosterahq.com/privacy-terms
+Contact details, the privacy policy and the terms of service are listed in
+this plugin's directory listing.
